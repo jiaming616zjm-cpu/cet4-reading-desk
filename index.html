@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#143b35">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="四级阅读案头">
+<link rel="manifest" href="./site.webmanifest">
+<link rel="icon" href="./icon.png">
+<link rel="apple-touch-icon" href="./icon.png">
+<link rel="stylesheet" href="./style.css">
+<title>四级阅读案头 · 2025</title>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#" aria-label="四级阅读案头首页"><span class="logo" data-icon="book"></span><span>四级阅读案头<small>CET-4 READING DESK</small></span></a>
+  <nav aria-label="主导航"><a href="#" id="homeNav">真题练习</a><a href="#notes" id="notesNav">我的笔记</a></nav>
+  <button class="button subtle backup" id="backupButton" data-icon="archive">备份</button>
+</header>
+<main id="main"></main>
+<footer class="footer"><span>CET-4 READING DESK</span><span>作答、原卷与笔记保存在当前设备</span></footer>
+<dialog id="dialog"><div class="dialog-body" id="dialogBody"></div></dialog>
+<input hidden type="file" id="paperFile" accept=".pdf,application/pdf">
+<input hidden type="file" id="backupFile" accept=".json,application/json">
+<div id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

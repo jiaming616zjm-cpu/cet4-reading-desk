@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "四级阅读案头 · 2025",
+  "short_name": "四级阅读",
+  "lang": "zh-CN",
+  "description": "2025 年四级仔细阅读真题、批改和圈画笔记",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f3",
+  "theme_color": "#143b35",
+  "icons": [
+    {"src": "./icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-large.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
